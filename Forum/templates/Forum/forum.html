@@ -1,0 +1,50 @@
+{% load static %} 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The power of friendship</title>
+    <link rel="stylesheet" href="{% static 'Forum/css/style.css' %}">
+    <script src="{% static 'Forum/js/script.js' %}"></script>
+
+</head>
+<body>
+    <div class="page">
+        <div class="Formbox" id="startScreen">
+            <img src="{% static 'images/Cloud.png' %}" alt="cloud" class="cloud-icon">
+            <h2 class="h2">Hi Hisou, Click here to start</h2>
+            <button id="startBtn" class="start-button">Start</button>
+        </div>
+        <!-- Quiz screen 1 -->
+         <div class = "Formbox" id = "quizScreen" style="display: none;">
+            <h2 class = "h2">Friendship test</h2>
+            <p class = "question">If someone asked you ‘what’s Soumaya’s other name?’ what would you say?</p>
+            <input type="text" id = "answer1" placeholder="Type your answer here">
+            <button class = "next-button" id="nextBtn">Next</button>
+         </div>
+         <!-- Quiz screen 2 -->
+         <div class = "Formbox" id = "quizScreen2" style="display: none;">
+            <h2 class = "h2">Friendship test</h2>
+            <p class = "question">If our friendship was a color, what would it be?</p>
+            <input type="text" id = "answer2" placeholder="Type your answer here">
+            <button class = "next-button" id="nextBtn2">Next</button>
+         </div>
+         <!-- Quiz screen 3 -->
+         <div class = "Formbox" id = "quizScreen3" style="display: none;">
+            <h2 class = "h2">Friendship test</h2>
+            <p class = "question">What’s something about me that most people don’t know?</p>
+            <input type="text" id = "answer3" placeholder="Type your answer here">
+            <button class = "next-button" id="nextBtn3">Next</button>
+         </div>
+          <!-- Quiz screen 4 -->
+         <div class = "Formbox" id = "quizScreen4" style="display: none;">
+            <h2 class = "h2">Friendship test</h2>
+            <p class = "question">Would you trust me with a secret?</p>
+            <button class = "next-button next-button--yes" data-answer="yes">Yes</button>
+            <button class = "next-button next-button--no" data-answer="no">No</button>
+         </div>
+    </div>
+</body>
+</html>
