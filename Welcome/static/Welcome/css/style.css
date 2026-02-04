@@ -13,3 +13,10 @@ body{
     text-align: center;
     white-space: nowrap;
 }
+.activity-description{
+    position: relative;
+    color: white;
+    text-align: center;
+    font-size: 1.2em;
+    top: 50%;
+}
